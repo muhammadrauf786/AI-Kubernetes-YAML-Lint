@@ -1,0 +1,19 @@
+{
+  "name": "ai-kube-lint",
+  "version": "1.0.0",
+  "description": "AI Kubernetes YAML Lint",
+  "main": "src/index.js",
+  "bin": {
+    "ai-kube-lint": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/lint.test.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "js-yaml": "^4.1.0",
+    "openai": "^4.0.0"
+  }
+}
